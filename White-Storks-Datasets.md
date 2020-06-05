@@ -31,7 +31,7 @@ List of all stork datasets :
 * ws173641633.csv (4 animals , 4 tags ,no data reuse , to be excluded as the storks don't fly to Africa but Spain) 
 * ws175720577.csv (8 animals , 8 tags ,no data reuse ) 
 * ws212096177.csv ( 18 animals, 24 tags, no data reuse)
-* ws21231406.csv (89 animals, 92 tags,  data are reused in ws332044860.csv and  ws74496970.csv   )
+* ws21231406.csv (89 animals, 92 tags,  data are reused in ws332044860.csv)
 * ws24442409.csv (37 animals, 37 tags, no data reuse) 
 * ws25080521.csv (21 animals, 166 tags , no data reuse) 
 * ws25166516.csv (21 animals, 20 tags, no data reuse) 
@@ -49,7 +49,7 @@ List of all stork datasets :
 
 All together approximatelly 900 storks. 
 
-³ Note, the dataset ws332044860.csv is a subset of ws21231406.csv . The respective study restricts the investigated individuals to  the time frame for spring migration.   For our purpose both subset will be removed. We will also remove the dataset with flight routes not going towards Africa at all. 
+³ Note, the dataset ws332044860.csv is a subset of ws21231406.csv . The respective study restricts the investigated individuals to  the time frame for spring migration. For our purpose the subset will be removed. We will also remove the dataset with flight routes not going towards Africa at all. 
 
 So We will remove the data sets :  
 * ws332044860.csv
