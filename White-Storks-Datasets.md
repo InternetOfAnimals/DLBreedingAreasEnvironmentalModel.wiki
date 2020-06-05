@@ -114,7 +114,7 @@ The final list of include study datasets then is :
 | MPIO white stork lifetime tracking data (2013-2014) | 74496970 |  
 | White Stork Loburg 2014 | 25080521 | 
 
-## Consolidated Stork Dataset 
+## Consolidated White Storks Dataset 
 
 The source data sets have different sets of columns. but there is a common set of columns found in all datasets 
 
