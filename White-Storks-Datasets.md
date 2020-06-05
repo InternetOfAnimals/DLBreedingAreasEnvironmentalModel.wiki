@@ -1,7 +1,6 @@
-Welcome to the IoA4DesertLocusts wiki!
 ## Readonly Stork Datasets from Movebank (MPI Radolfzell)  
 
-All white stork related datasets we received  originate from [Movebank](www.movebank.org). This database is owned and maintained by the MPI Rudolfzell. Ornithologists store and share their study data in this database.   
+All white storks related datasets we received originate from [Movebank](www.movebank.org). This database is owned and maintained by the MPI Rudolfzell. Ornithologists store and share their study data in this database.   
 The study datasets are provided as .csv  files (comma separated values). The attributes/column names in these datasets are described in the [Attribute Directory ](https://www.movebank.org/node/2381). All white stork datasets share the attributes 
 
 * event-id
@@ -11,8 +10,8 @@ The study datasets are provided as .csv  files (comma separated values). The att
 * location-long
 * location-lat
 * ground-speed
-* height-above-ellipsoid
-* heading
+* height-above-ellipsoid (not in all)
+* heading (not in all)
 
 All stork datasets have been downloaded to the COS of the SQL Query  service using the prefix sql/IoAData/csv/ws[study-id]  . To reference these datasets in SQL Query Service SQL statement use the url cos://us-geo/sql/IoAData/csv/ws[studyid].csv.  
 You also find the data sets on UtesCOS instance using the url cos://us-geo/6spd/IoAData/csv/ws[studyid].csv.
