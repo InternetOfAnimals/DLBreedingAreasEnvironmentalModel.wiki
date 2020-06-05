@@ -10,11 +10,13 @@ The study datasets are provided as .csv  files (comma separated values). The att
 * location-long
 * location-lat
 * ground-speed
-* height-above-ellipsoid (not in all)
-* heading (not in all)
+* height-above-ellipsoid (not in ws7431347.csv) 
+* heading (not in ws150450794.csv) 
 
-All stork datasets have been downloaded to the COS of the SQL Query  service using the prefix sql/IoAData/csv/ws[study-id]  . To reference these datasets in SQL Query Service SQL statement use the url cos://us-geo/sql/IoAData/csv/ws[studyid].csv.  
-You also find the data sets on UtesCOS instance using the url cos://us-geo/6spd/IoAData/csv/ws[studyid].csv.
+All stork datasets have been mad on IBM Cloud Object Storage accessible via IBM Cloud SQL Queryservice using the prefix sql/IoAData/csv/ws[study-id] in the SQL query. 
+
+To reference these datasets in SQL Query Service SQL statement use the url cos://us-geo/sql/IoAData/csv/ws[studyid].csv (needs change)  
+You also find the datasets on UtesCOS instance using the url cos://us-geo/6spd/IoAData/csv/ws[studyid].csv.(needs change)
  
 List of all stork datasets :
 
