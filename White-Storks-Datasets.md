@@ -132,12 +132,17 @@ Columns marked with (*) were required, i.e. rows without values for these column
 
 First the individual data sets were normalized using IBM Cloud SQL Query. To get rid of unnecessary columns and potential rows without values in required columns I used the following SQL statement:
 
-``SELECT `event-id`, timestamp, `tag-local-identifier`, `tag-individual-identifier`, `location-long`, `location-lat`, `ground-speed`, `height-above-ellipsoid`, heading FROM cos:/6spd/ws<studyid>.csv STORED AS CSV WHERE `event-id` IS NOT NULL AND timestamp IS NOT NULL AND `tag-local-identifier` IS NOT NULL AND `tag-individual-identifier` IS NOT NULL AND `location-long` IS NOT NULL AND `location-lat` IS NOT NULL INTO <temporary COS location> STORED AS CSV``
-
+    SELECT `event-id`, timestamp, `tag-local-identifier`, `tag-individual-identifier`, `location-long`, `location-lat`, 
+           `ground-speed`, `height-above-ellipsoid`, heading 
+    FROM   cos:/6spd/ws<studyid>.csv STORED AS CSV 
+    WHERE  `event-id` IS NOT NULL AND timestamp IS NOT NULL AND `tag-local-identifier` IS NOT NULL AND 
+           `tag-individual-identifier` IS NOT NULL AND `location-long` IS NOT NULL AND `location-lat` IS NOT NULL 
+    INTO   <temporary COS location> STORED AS CSV``
 
 Two original datasets had to be handled differently, since ws150450794.csv did not contain the heading column and ws7431347.csv did not contain the height-above-ellipsoid column. They were normalized using the following SQL statements respectively:
 
-`SELECT `event-id`, timestamp, `tag-local-identifier`,`tag-individual-identifier`, `location-long`, `location-lat`, `ground-speed`, `height-above-ellipsoid`, '' AS heading FROM cos://us-geo/sql/IoAData/csv/ws150450794.csv STORED AS CSV WHERE `event-id` IS NOT NULL AND timestamp IS NOT NULL AND `tag-local-identifier` IS NOT NULL AND `tag-individual-identifier` IS NOT NULL AND `location-long` IS NOT NULL AND `location-lat` IS NOT NULL INTO <temporary COS location> STORED AS CSV`
+    SELECT `event-id`, timestamp, `tag-local-identifier`,`tag-individual-identifier`, `location-long`, `location-lat`, `     
+  ground-speed`, `height-above-ellipsoid`, '' AS heading FROM cos://us-geo/sql/IoAData/csv/ws150450794.csv STORED AS CSV WHERE `event-id` IS NOT NULL AND timestamp IS NOT NULL AND `tag-local-identifier` IS NOT NULL AND `tag-individual-identifier` IS NOT NULL AND `location-long` IS NOT NULL AND `location-lat` IS NOT NULL INTO <temporary COS location> STORED AS CSV`
 
 `SELECT `event-id`, timestamp, `tag-local-identifier`, `location-long`, `location-lat`, `ground-speed`, '' AS `height-above-ellipsoid`, heading FROM cos://us-geo/sql/IoAData/csv/ws7431347.csv STORED AS CSV WHERE `event-id` IS NOT NULL AND timestamp IS NOT NULL AND `tag-local-identifier` IS NOT NULL AND `location-long` IS NOT NULL AND `location-lat` IS NOT NULL INTO <temporary COS location> STORED AS CSV`
 
