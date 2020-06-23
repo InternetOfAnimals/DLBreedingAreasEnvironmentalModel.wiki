@@ -58,29 +58,30 @@ So We will remove the data sets :
 * ws9493881.csv
 
 The final list of include study datasets then is : 
+* ws10157679.csv (Tunesia, inactive since 2015)
+* ws10236270.csv (Armenia, inactive since 2018)
+* ws10449318.csv (North Africa, active)
+* ws10449535.csv (North Africa,inactive since 2016)
+* ws10449698.csv (North Africa, active)
+* ws10596067.csv (Africa, inactive since 2016)
+* ws10763606.csv (Africa,inactive since 2015)
+* ws150450794.csv (Africa,inactive since 2013 )
+* ws175720577.csv (Africa,active )
+* ws212096177.csv (North West Africa , active)
+* ws21231406.csv (West and Central Africa, active)
+* ws24442409.csv (West and East Africa, active)
+* ws25080521.csv (West and East Africa ,active)
+* ws25166516.csv (East Africa, inactive since 2015)
+* ws3726265.csv (East Africa (from Israel) ,inactive since 2014 )
+* ws560041066.csv (East Africa, inactive since 2016)
+* ws7002955.csv (East Africa, inactive since 2015)
+* ws7431347.csv (West and East Africa, active)
+* ws76367850.csv (West Africa, active)
+* ws9648615.csv(West Africa, active)
+* ws8863543.csv (East Africa, active)
+* ws74496970.csv (West and East Africa, inactive sind 2014)
 
-* ws10157679.csv  
-* ws10236270.csv  
-* ws10449318.csv  
-* ws10449535.csv  
-* ws10449698.csv  
-* ws10596067.csv    
-* ws10763606.csv  
-* ws150450794.csv  
-* ws175720577.csv  
-* ws212096177.csv  
-* ws21231406.csv  
-* ws24442409.csv  
-* ws25080521.csv  
-* ws25166516.csv  
-* ws3726265.csv  
-* ws560041066.csv  
-* ws7002955.csv  
-* ws7431347.csv 
-* ws76367850.csv   
-* ws9648615.csv 
-* ws8863543.csv 
-* ws74496970.csv   
+   
 
 ## Mapping of the descriptive study name to the study id   
 | studyname | studyid  	|
