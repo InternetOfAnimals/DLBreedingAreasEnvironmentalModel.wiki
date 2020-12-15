@@ -1,6 +1,6 @@
 # Welcome to the IoA4DesertLocusts Project
 
-This is a data science project the objective of which is to build a Cloud Service which detects and warn about potential desert locust breeding areas. 
+This is a data science project the objective of which is to build a Cloud Service which detects and warns about potential desert locust breeding areas. 
 
 Breeding areas are  identified based on different data sources: 
  
