@@ -1,7 +1,7 @@
 - Data Labeling with Locust Sighting closer than 20 km and build random forest model
 - Visualize the Random Forest Classifier for both favorable conditions for locust breeding (threat levels) and  occurence of locust sightings  
 - Include LC = 10 in threat level definition  level 2 
+- Jackknife and Feature Engineering 
 - Decision Tree versus Random Forest  
 - Grid Search  
 - Try other algorithms for classification (Logistic Regression, etc. ) 
-- More to come 
